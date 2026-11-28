@@ -1,0 +1,65 @@
+
+---
+import Layout from '../layouts/Layout.astro';
+import FormularioContacto from '../components/FormularioContacto.jsx';
+---
+
+<Layout
+  title="Contacto | Bitácora de Cruceros"
+  description="Envíanos tus sugerencias de nuevos destinos."
+>
+
+  <section class="contacto-hero">
+
+    <div class="container">
+
+      <span>CONTACTA CON NOSOTROS</span>
+
+      <h1>¿Qué destino nos recomiendas?</h1>
+
+      <p>
+        Ayúdanos a descubrir nuevos puertos y
+        mejorar nuestra Bitácora de Cruceros.
+      </p>
+
+    </div>
+
+  </section>
+
+  <div class="container contacto-contenedor">
+
+    <aside class="contacto-info">
+
+      <span class="contacto-icono">⚓</span>
+
+      <h2>Tu opinión es importante</h2>
+
+      <p>
+        ¿Conoces algún puerto que deberíamos
+        incluir en nuestro itinerario?
+      </p>
+
+      <p>
+        Comparte tus recomendaciones y ayúdanos
+        a descubrir nuevas experiencias.
+      </p>
+
+      <hr />
+
+      <h3>¿Qué puedes sugerir?</h3>
+
+      <ul>
+        <li>Nuevos destinos.</li>
+        <li>Atracciones turísticas.</li>
+        <li>Excursiones interesantes.</li>
+        <li>Consejos para viajeros.</li>
+        <li>Mejoras para nuestra web.</li>
+      </ul>
+
+    </aside>
+
+    <FormularioContacto client:load />
+
+  </div>
+
+</Layout>

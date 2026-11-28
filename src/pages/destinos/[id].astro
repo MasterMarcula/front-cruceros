@@ -1,0 +1,16 @@
+
+---
+import Layout from '../../layouts/Layout.astro';
+import DetalleDestino from '../../components/DetalleDestino.jsx';
+
+export const prerender = false;
+
+const { id } = Astro.params;
+---
+
+<Layout
+  title="Detalle del destino | Bitácora de Cruceros"
+  description="Descubre toda la información de nuestro destino."
+>
+  <DetalleDestino id={id} client:load />
+</Layout>

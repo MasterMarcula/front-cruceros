@@ -1,0 +1,12 @@
+
+---
+import Layout from '../layouts/Layout.astro';
+import ListaDestinos from '../components/ListaDestinos.jsx';
+---
+
+<Layout
+  title="Destinos | Bitácora de Cruceros"
+  description="Explora los destinos de nuestra ruta de crucero."
+>
+  <ListaDestinos client:load />
+</Layout>

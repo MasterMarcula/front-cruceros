@@ -1,0 +1,394 @@
+
+/* Presentación principal */
+
+.acerca-hero {
+  padding: 100px 20px;
+  background: linear-gradient(
+    135deg,
+    #08263e,
+    #123b5d,
+    #168c91
+  );
+  color: white;
+  text-align: center;
+}
+
+.acerca-etiqueta {
+  color: #e6b85c;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.acerca-hero h1 {
+  font-size: 3.5rem;
+  margin: 20px 0;
+}
+
+.acerca-hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.acerca-boton {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 8px;
+  background: #e6b85c;
+  color: #08263e;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.acerca-boton:hover {
+  background: #f4cf85;
+}
+
+/* Historia del proyecto */
+
+.acerca-seccion {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.acerca-historia {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.acerca-subtitulo {
+  color: #087f7b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.acerca-historia h2,
+.acerca-encabezado h2 {
+  color: #123b5d;
+  font-size: 2.2rem;
+  margin: 15px 0 22px;
+}
+
+.acerca-historia p {
+  color: #526474;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.acerca-frase {
+  background: #123b5d;
+  color: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.acerca-frase > span {
+  font-size: 3rem;
+}
+
+.acerca-frase blockquote {
+  font-size: 1.7rem;
+  line-height: 1.5;
+  margin: 25px 0;
+}
+
+.acerca-frase small {
+  color: #e6b85c;
+}
+
+/* Estadísticas */
+
+.acerca-estadisticas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.acerca-estadisticas > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.acerca-estadisticas span {
+  font-size: 1.8rem;
+}
+
+.acerca-estadisticas strong {
+  color: #123b5d;
+  font-size: 2.5rem;
+}
+
+.acerca-estadisticas p {
+  color: #526474;
+  text-align: center;
+}
+
+/* Encabezados de secciones */
+
+.acerca-encabezado {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.acerca-encabezado p {
+  color: #526474;
+  line-height: 1.7;
+}
+
+/* Sección del mapa */
+
+.acerca-ruta {
+  padding: 65px 0;
+  background: #eaf2f6;
+  scroll-margin-top: 25px;
+}
+
+.mapa-contenedor {
+  padding: 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mapa-crucero {
+  width: 100%;
+  height: 450px;
+  border-radius: 12px;
+  z-index: 1;
+}
+
+/* Marcadores personalizados */
+
+.marcador-crucero {
+  background: transparent;
+  border: none;
+}
+
+.marcador-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: #123b5d;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Ventanas informativas del mapa */
+
+.mapa-popup {
+  min-width: 150px;
+}
+
+.mapa-popup > span {
+  color: #087f7b;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.mapa-popup h3 {
+  color: #123b5d;
+  margin: 8px 0;
+  font-size: 1.2rem;
+}
+
+.mapa-popup p {
+  color: #526474;
+  margin: 8px 0;
+}
+
+.mapa-popup a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #123b5d;
+  font-weight: 700;
+}
+
+/* Leyenda del mapa */
+
+.mapa-leyenda {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.mapa-leyenda-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f5f8fa;
+  text-decoration: none;
+}
+
+.mapa-leyenda-item:hover {
+  background: #e1f0f0;
+}
+
+.mapa-leyenda-item > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #123b5d;
+  color: white;
+  font-weight: 700;
+}
+
+.mapa-leyenda-item strong {
+  display: block;
+  color: #123b5d;
+}
+
+.mapa-leyenda-item small {
+  display: block;
+  margin-top: 4px;
+  color: #526474;
+}
+
+.mapa-nota {
+  color: #607080;
+  font-size: 0.85rem;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Guía del viajero */
+
+.guia-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.guia-card {
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  border-top: 4px solid #16a6a1;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.guia-card:hover {
+  transform: translateY(-5px);
+}
+
+.guia-icono {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.guia-card h3 {
+  color: #123b5d;
+  margin-bottom: 12px;
+}
+
+.guia-card p {
+  color: #526474;
+  line-height: 1.7;
+}
+
+/* Llamada a la acción */
+
+.acerca-cta {
+  padding: 65px 20px;
+  background: #123b5d;
+  color: white;
+  text-align: center;
+}
+
+.acerca-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.acerca-cta p {
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 900px) {
+
+  .acerca-historia {
+    grid-template-columns: 1fr;
+  }
+
+  .acerca-estadisticas,
+  .mapa-leyenda,
+  .guia-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .acerca-hero h1 {
+    font-size: 2.8rem;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .acerca-hero {
+    padding: 65px 15px;
+  }
+
+  .acerca-hero h1 {
+    font-size: 2rem;
+  }
+
+  .acerca-historia h2,
+  .acerca-encabezado h2 {
+    font-size: 1.8rem;
+  }
+
+  .acerca-estadisticas,
+  .mapa-leyenda,
+  .guia-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mapa-crucero {
+    height: 350px;
+  }
+
+  .mapa-contenedor {
+    padding: 10px;
+  }
+
+  .acerca-seccion {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .acerca-frase {
+    padding: 25px;
+  }
+
+}

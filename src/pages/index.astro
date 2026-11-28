@@ -1,0 +1,642 @@
+
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+    title="Inicio | Bitácora de Cruceros"
+    description="Descubre nuestro itinerario de cruceros y los pueblos que visitamos."
+>
+
+    <!-- HERO PRINCIPAL -->
+
+    <section class="hero">
+        <div class="hero-content container">
+
+            <span class="hero-label">
+                EXPLORA EL MUNDO CON NOSOTROS
+            </span>
+
+            <h1>
+                Cada puerto tiene
+                <span>una historia</span>
+            </h1>
+
+            <p>
+                Descubre ciudades, pueblos, culturas y experiencias
+                inolvidables a través de nuestra bitácora de cruceros.
+            </p>
+
+            <a href="/destinos" class="btn">
+                Explorar destinos →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- PRESENTACION -->
+
+    <section class="presentation container">
+
+        <div class="section-heading">
+            <span class="eyebrow">NUESTRA EXPERIENCIA</span>
+
+            <h2>Mucho más que un viaje</h2>
+
+            <p>
+                Cada escala es una oportunidad para conocer nuevos
+                lugares, descubrir culturas y disfrutar experiencias
+                únicas.
+            </p>
+        </div>
+
+        <div class="features">
+
+            <article class="feature-card">
+                <span>🌍</span>
+                <h3>Destinos increíbles</h3>
+                <p>
+                    Explora pueblos y ciudades de diferentes
+                    regiones del mundo.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <span>🏛️</span>
+                <h3>Experiencias locales</h3>
+                <p>
+                    Descubre monumentos, playas, gastronomía
+                    y lugares especiales.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <span>🚢</span>
+                <h3>Un viaje inolvidable</h3>
+                <p>
+                    Sigue nuestro recorrido y conoce cada
+                    escala de nuestra aventura.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ITINERARIO -->
+
+    <section class="itinerary">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">NUESTRO RECORRIDO</span>
+                <h2>Un viaje, muchas historias</h2>
+                <p>
+                    Algunas de las escalas que forman parte
+                    de nuestra aventura.
+                </p>
+            </div>
+
+            <div class="itinerary-list">
+
+                <div class="itinerary-item">
+                    <span class="day">01</span>
+                    <div>
+                        <h3>Valencia, España</h3>
+                        <p>Inicio de nuestra aventura mediterránea.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">02</span>
+                    <div>
+                        <h3>Barcelona, España</h3>
+                        <p>Arquitectura, cultura y gastronomía.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">03</span>
+                    <div>
+                        <h3>Civitavecchia, Italia</h3>
+                        <p>Una escala para descubrir Roma.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">04</span>
+                    <div>
+                        <h3>San Juan, Puerto Rico</h3>
+                        <p>Historia y ambiente caribeño.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LLAMADA A LA ACCION -->
+
+    <section class="call-to-action container">
+
+        <h2>¿Preparado para descubrir nuevos destinos?</h2>
+
+        <p>
+            Consulta nuestro catálogo y encuentra tu próxima
+            aventura.
+        </p>
+
+        <a href="/destinos" class="btn">
+            Ver todos los destinos
+        </a>
+
+    </section>
+
+</Layout>
+
+<style>
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8,38,62,0.95),
+            rgba(8,38,62,0.55)
+        ),
+        linear-gradient(135deg, #123b5d, #16a6a1);
+}
+
+.hero-content {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.hero-label {
+    color: #e6b85c;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    max-width: 750px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #e6b85c;
+}
+
+.hero p {
+    max-width: 580px;
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #e5edf3;
+}
+
+.presentation {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.eyebrow {
+    color: #16a6a1;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #123b5d;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    margin: 15px 0 8px;
+    color: #123b5d;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+.itinerary {
+    background: #eaf1f5;
+    padding: 75px 0;
+}
+
+.itinerary-list {
+    max-width: 700px;
+    margin: auto;
+}
+
+.itinerary-item {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 10px;
+}
+
+.day {
+    color: #16a6a1;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.itinerary-item h3 {
+    color: #123b5d;
+}
+
+.itinerary-item p {
+    color: #64748b;
+}
+
+.call-to-action {
+    text-align: center;
+    padding-top: 75px;
+    padding-bottom: 30px;
+}
+
+.call-to-action h2 {
+    color: #123b5d;
+    font-size: 30px;
+}
+
+.call-to-action p {
+    margin: 15px 0 25px;
+    color: #64748b;
+}
+
+@media (max-width: 700px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+
+</style>
+
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+    title="Inicio | Bitácora de Cruceros"
+    description="Descubre nuestro itinerario de cruceros y los pueblos que visitamos."
+>
+
+    <!-- HERO PRINCIPAL -->
+
+    <section class="hero">
+        <div class="hero-content container">
+
+            <span class="hero-label">
+                EXPLORA EL MUNDO CON NOSOTROS
+            </span>
+
+            <h1>
+                Cada puerto tiene
+                <span>una historia</span>
+            </h1>
+
+            <p>
+                Descubre ciudades, pueblos, culturas y experiencias
+                inolvidables a través de nuestra bitácora de cruceros.
+            </p>
+
+            <a href="/destinos" class="btn">
+                Explorar destinos →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- PRESENTACION -->
+
+    <section class="presentation container">
+
+        <div class="section-heading">
+            <span class="eyebrow">NUESTRA EXPERIENCIA</span>
+
+            <h2>Mucho más que un viaje</h2>
+
+            <p>
+                Cada escala es una oportunidad para conocer nuevos
+                lugares, descubrir culturas y disfrutar experiencias
+                únicas.
+            </p>
+        </div>
+
+        <div class="features">
+
+            <article class="feature-card">
+                <span>🌍</span>
+                <h3>Destinos increíbles</h3>
+                <p>
+                    Explora pueblos y ciudades de diferentes
+                    regiones del mundo.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <span>🏛️</span>
+                <h3>Experiencias locales</h3>
+                <p>
+                    Descubre monumentos, playas, gastronomía
+                    y lugares especiales.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <span>🚢</span>
+                <h3>Un viaje inolvidable</h3>
+                <p>
+                    Sigue nuestro recorrido y conoce cada
+                    escala de nuestra aventura.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ITINERARIO -->
+
+    <section class="itinerary">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">NUESTRO RECORRIDO</span>
+                <h2>Un viaje, muchas historias</h2>
+                <p>
+                    Algunas de las escalas que forman parte
+                    de nuestra aventura.
+                </p>
+            </div>
+
+            <div class="itinerary-list">
+
+                <div class="itinerary-item">
+                    <span class="day">01</span>
+                    <div>
+                        <h3>Valencia, España</h3>
+                        <p>Inicio de nuestra aventura mediterránea.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">02</span>
+                    <div>
+                        <h3>Barcelona, España</h3>
+                        <p>Arquitectura, cultura y gastronomía.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">03</span>
+                    <div>
+                        <h3>Civitavecchia, Italia</h3>
+                        <p>Una escala para descubrir Roma.</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-item">
+                    <span class="day">04</span>
+                    <div>
+                        <h3>San Juan, Puerto Rico</h3>
+                        <p>Historia y ambiente caribeño.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LLAMADA A LA ACCION -->
+
+    <section class="call-to-action container">
+
+        <h2>¿Preparado para descubrir nuevos destinos?</h2>
+
+        <p>
+            Consulta nuestro catálogo y encuentra tu próxima
+            aventura.
+        </p>
+
+        <a href="/destinos" class="btn">
+            Ver todos los destinos
+        </a>
+
+    </section>
+
+</Layout>
+
+<style>
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8,38,62,0.95),
+            rgba(8,38,62,0.55)
+        ),
+        linear-gradient(135deg, #123b5d, #16a6a1);
+}
+
+.hero-content {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.hero-label {
+    color: #e6b85c;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    max-width: 750px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #e6b85c;
+}
+
+.hero p {
+    max-width: 580px;
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #e5edf3;
+}
+
+.presentation {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.eyebrow {
+    color: #16a6a1;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #123b5d;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    margin: 15px 0 8px;
+    color: #123b5d;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+.itinerary {
+    background: #eaf1f5;
+    padding: 75px 0;
+}
+
+.itinerary-list {
+    max-width: 700px;
+    margin: auto;
+}
+
+.itinerary-item {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 10px;
+}
+
+.day {
+    color: #16a6a1;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.itinerary-item h3 {
+    color: #123b5d;
+}
+
+.itinerary-item p {
+    color: #64748b;
+}
+
+.call-to-action {
+    text-align: center;
+    padding-top: 75px;
+    padding-bottom: 30px;
+}
+
+.call-to-action h2 {
+    color: #123b5d;
+    font-size: 30px;
+}
+
+.call-to-action p {
+    margin: 15px 0 25px;
+    color: #64748b;
+}
+
+@media (max-width: 700px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+
+</style>
