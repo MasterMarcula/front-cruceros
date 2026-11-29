@@ -2,8 +2,8 @@
 import { useEffect, useState } from 'react';
 import '../styles/detalle.css';
 
-const apiUrl = import.meta.env.PUBLIC_API_URL;
-const response = await fetch(`${apiUrl}/api/destinos`);
+const API_URL =
+  import.meta.env.PUBLIC_API_URL || "http://localhost:3000/api/v1";
 
 export default function DetalleDestino({ id }) {
 
