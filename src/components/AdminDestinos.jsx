@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import "../styles/admin.css";
 
-const API_URL =
-  import.meta.env.PUBLIC_API_URL || "http://localhost:3000/api/v1";
+const API_URL = import.meta.env.PUBLIC_API_URL;
+const response = await fetch(`${API_URL}/api/destinos`);
 
 const formularioInicial = {
   nombre: "",
