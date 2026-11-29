@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import '../styles/destinos.css';
 
-const API_URL =
-  import.meta.env.PUBLIC_API_URL || 'http://localhost:3000/api/v1';
+const API_URL = import.meta.env.PUBLIC_API_URL;
+const response = await fetch(`${apiUrl}/api/destinos`);
 
 export default function ListaDestinos() {
   const [destinos, setDestinos] = useState([]);
